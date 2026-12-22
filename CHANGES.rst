@@ -10,7 +10,10 @@ Bug fixes and minor changes
 
 + `#171`_: Fix `dumpinvestigation.py` example script
 
++ `#172`_: Test included XML Schema Definition files
+
 .. _#171: https://github.com/icatproject/python-icat/pull/171
+.. _#172: https://github.com/icatproject/python-icat/pull/172
 
 
 .. _changes-1_7_0:
